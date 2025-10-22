@@ -19,11 +19,11 @@ Desarrollar un **Plan de Auditoría de Tecnologías de la Información** para ev
 
 ### Actividades a realizar
 
-1. Clonar el repositorio y desplegar el entorno con **Vagrant y Chef**.  
-2. Tomar capturas del proceso y del funcionamiento final.  
-3. Revisar el código fuente y documentar evidencias técnicas (archivos, comandos, configuraciones).  
-4. Identificar **5 riesgos críticos** asociados a seguridad, configuración y operación.  
-5. Elaborar la **Matriz de Riesgos TI** con los campos:
+1. Clonar el repositorio y desplegar el entorno con **Vagrant y Chef**.  (Anexo1)
+2. Tomar capturas del proceso y del funcionamiento final.   (Anexo2)
+3. Revisar el código fuente y documentar evidencias técnicas (archivos, comandos, configuraciones).  (Anexo3)
+4. Identificar **5 riesgos críticos** asociados a seguridad, configuración y operación.  (Anexo4)
+5. Elaborar la **Matriz de Riesgos TI** con los campos: (Anexo5)
    - Riesgo identificado  
    - Causa específica (referencia a evidencia técnica)  
    - Nivel de riesgo (alto, medio, bajo)  
@@ -86,12 +86,6 @@ El proyecto define su arquitectura mediante un `Vagrantfile` y recetas Chef (`co
 | **3** | Configuración insegura en `Vagrantfile` |
 | **4** | Logs ausentes en servicios |
 | **5** | Versiones obsoletas detectadas |
-| **6** | Falta de separación de entornos |
-| **7** | Normativa ISO/IEC 27001 aplicable |
-| **8** | Instrumentos de evidencia (checklist, entrevistas) |
-| **9** | Matriz de trazabilidad Objetivo-Procedimiento-Evidencia |
-| **10** | Cronograma detallado de actividades |
-
 ---
 
 ## 🕒 Cronograma General
